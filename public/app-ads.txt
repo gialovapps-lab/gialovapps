@@ -13,7 +13,6 @@ bidmachine.io,466,DIRECT
 #Meta Audience Network
 
 facebook.com, 905421329099283, DIRECT, c3e20eee3f780d68
-facebook.com, 905421329099283, RESELLER, c3e20eee3f780d68
 
 #Add other networks if applicable
 
